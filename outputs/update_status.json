@@ -1,7 +1,7 @@
 {
   "state": "success",
-  "started_at": "2026-12-05T07:49:17.022710+00:00",
-  "finished_at": "2026-12-05T07:50:28.313980+00:00",
+  "started_at": "2026-12-06T07:37:00.696047+00:00",
+  "finished_at": "2026-12-06T07:38:06.142269+00:00",
   "current_step": null,
   "completed_steps": [
     "data_pipeline.collect_ecos_data",
