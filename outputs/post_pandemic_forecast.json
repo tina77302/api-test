@@ -3,7 +3,7 @@
     "definition": "post-pandemic",
     "start": "2022-01",
     "training_end": "2026-07",
-    "latest_input": "2026-12-07",
+    "latest_input": "2026-12-08",
     "training_samples": 55
   },
   "target": "Korea policy-rate direction three months ahead",
@@ -52,17 +52,17 @@
       "logistic_regression": {
         "direction": "동결",
         "probabilities": {
-          "인하": 0.05179,
-          "동결": 0.64659,
-          "인상": 0.30162
+          "인하": 0.051904,
+          "동결": 0.651991,
+          "인상": 0.296106
         }
       },
       "random_forest": {
         "direction": "인상",
         "probabilities": {
           "인하": 0.050817,
-          "동결": 0.454919,
-          "인상": 0.494263
+          "동결": 0.455024,
+          "인상": 0.494159
         }
       },
       "xgboost": {
@@ -77,9 +77,9 @@
     "equal_weight_ml_ensemble": {
       "direction": "동결",
       "probabilities": {
-        "인하": 0.051266,
-        "동결": 0.4783,
-        "인상": 0.470433
+        "인하": 0.051304,
+        "동결": 0.480135,
+        "인상": 0.46856
       }
     }
   },
