@@ -54,7 +54,7 @@
       "cut_recall": 0.1,
       "hold_recall": 0.5862068965517241,
       "hike_recall": 0.38095238095238093,
-      "brier_score": 0.6775022719604329
+      "brier_score": 0.677502271960433
     },
     "folds": [
       {
@@ -76,7 +76,7 @@
           "cut_recall": 0.0,
           "hold_recall": 0.0,
           "hike_recall": 0.08333333333333333,
-          "brier_score": 0.8761412496320546
+          "brier_score": 0.8761412496320543
         }
       },
       {
@@ -99,7 +99,7 @@
           "cut_recall": 0.0,
           "hold_recall": 0.0,
           "hike_recall": 0.6,
-          "brier_score": 0.7403537245408186
+          "brier_score": 0.7403537245408195
         }
       },
       {
@@ -168,7 +168,7 @@
           "cut_recall": 0.0,
           "hold_recall": 0.75,
           "hike_recall": 1.0,
-          "brier_score": 0.4583434051201544
+          "brier_score": 0.45834340512015453
         }
       }
     ]
@@ -184,13 +184,13 @@
     }
   },
   "latest_prediction": {
-    "as_of_date": "2026-12-08",
+    "as_of_date": "2026-12-09",
     "current_rate": 3.25,
     "direction": "동결",
     "probabilities": {
-      "인하": 0.15321440895999894,
-      "동결": 0.6098606968013269,
-      "인상": 0.23692489423867416
+      "인하": 0.15708369516234413,
+      "동결": 0.6094738837146016,
+      "인상": 0.23344242112305416
     }
   },
   "reliability_assessment": {
