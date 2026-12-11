@@ -1,22 +1,22 @@
 {
-  "as_of_date": "2026-12-10",
+  "as_of_date": "2026-12-11",
   "status": "partial_current_month",
   "target": "Korea policy rate three months ahead",
   "features": {
     "current_rate": 3.25,
     "inflation": 2.7304,
-    "exchange_rate": 1321.85,
+    "exchange_rate": 1321.6,
     "unemployment": 2.5,
-    "bond_3y": 3.6991,
-    "us_policy_rate": 3.8869
+    "bond_3y": 3.6831,
+    "us_policy_rate": 3.8877
   },
   "source_periods": {
-    "current_rate": "20261208",
+    "current_rate": "20261209",
     "inflation": "2026-11",
-    "exchange_rate": "20261201~20261210",
+    "exchange_rate": "20261201~20261211",
     "unemployment": "2026-10",
-    "bond_3y": "20261201~20261210",
-    "us_policy_rate": "2026-11-26~2026-12-08"
+    "bond_3y": "20261201~20261211",
+    "us_policy_rate": "2026-11-27~2026-12-09"
   },
   "notes": [
     "현재 월이 끝나기 전의 잠정 입력값입니다.",
