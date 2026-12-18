@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-17",
+  "as_of_date": "2026-12-18",
   "data_status": "partial_current_month",
   "target": "Korea policy rate three months ahead",
   "current_rate": 3.25,
@@ -9,49 +9,49 @@
       "direction": "동결"
     },
     "linear_regression": {
-      "predicted_rate": 3.3276,
+      "predicted_rate": 3.325,
       "direction": "인상"
     },
     "direction_classifier": {
       "predicted_direction": "동결",
       "probabilities": {
-        "인하": 0.187021,
-        "동결": 0.485365,
-        "인상": 0.327614
+        "인하": 0.19155,
+        "동결": 0.48591,
+        "인상": 0.32254
       }
     },
     "random_forest": {
       "predicted_direction": "동결",
       "probabilities": {
-        "인하": 0.19868,
-        "동결": 0.427664,
-        "인상": 0.373656
+        "인하": 0.197052,
+        "동결": 0.426434,
+        "인상": 0.376513
       }
     },
     "xgboost": {
       "predicted_direction": "동결",
       "probabilities": {
-        "인하": 0.096625,
-        "동결": 0.703289,
-        "인상": 0.200086
+        "인하": 0.096122,
+        "동결": 0.69963,
+        "인상": 0.204248
       }
     }
   },
   "features": {
     "current_rate": 3.25,
     "inflation": 2.7304,
-    "exchange_rate": 1325.6846,
+    "exchange_rate": 1327.4143,
     "unemployment": 2.5,
-    "bond_3y": 3.6427,
-    "us_policy_rate": 4.0054
+    "bond_3y": 3.6325,
+    "us_policy_rate": 4.0246
   },
   "source_periods": {
-    "current_rate": "20261214",
+    "current_rate": "20261218",
     "inflation": "2026-11",
-    "exchange_rate": "20261201~20261217",
+    "exchange_rate": "20261201~20261218",
     "unemployment": "2026-10",
-    "bond_3y": "20261201~20261216",
-    "us_policy_rate": "2026-12-03~2026-12-15"
+    "bond_3y": "20261201~20261217",
+    "us_policy_rate": "2026-12-04~2026-12-16"
   },
   "warnings": [
     "현재 월이 끝나기 전의 잠정 입력을 사용했습니다.",
