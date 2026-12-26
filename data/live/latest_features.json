@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-25",
+  "as_of_date": "2026-12-26",
   "status": "partial_current_month",
   "target": "Korea policy rate three months ahead",
   "features": {
@@ -11,12 +11,12 @@
     "us_policy_rate": 4.14
   },
   "source_periods": {
-    "current_rate": "20261222",
+    "current_rate": "20261223",
     "inflation": "2026-11",
     "exchange_rate": "20261201~20261224",
     "unemployment": "2026-10",
     "bond_3y": "20261201~20261224",
-    "us_policy_rate": "2026-12-11~2026-12-22"
+    "us_policy_rate": "2026-12-12~2026-12-22"
   },
   "notes": [
     "현재 월이 끝나기 전의 잠정 입력값입니다.",

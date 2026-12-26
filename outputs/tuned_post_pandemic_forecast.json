@@ -2,7 +2,7 @@
   "analysis_period": {
     "start": "2022-01",
     "training_end": "2026-07",
-    "latest_input": "2026-12-25",
+    "latest_input": "2026-12-26",
     "training_samples": 55
   },
   "features": [
@@ -117,7 +117,7 @@
       ],
       "latest_probabilities": {
         "인하": 0.06167940685045949,
-        "동결": 0.5124396407685881,
+        "동결": 0.5124396407685882,
         "인상": 0.42588095238095247
       },
       "top_features": [
